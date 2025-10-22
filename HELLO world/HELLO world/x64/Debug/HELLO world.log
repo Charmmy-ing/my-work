@@ -1,0 +1,3 @@
+﻿  Hello world.cpp
+D:\C\HELLO world\HELLO world\Hello world.cpp(4,9): warning C4129: “;：: 不可识别的字符转义序列
+  HELLO world.vcxproj -> D:\C\HELLO world\x64\Debug\HELLO world.exe
